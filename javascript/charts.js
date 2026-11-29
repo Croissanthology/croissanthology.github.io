@@ -85,9 +85,10 @@
   }
   var pct = function (v) { return "+" + Math.round(v) + "%"; };
 
-  CHARTS["gdp-since-1970"] = function (box, W, H) {
+  /* vacuum: the same two lines under a tall empty sky, for "how much is left to fill" */
+  function gdp(box, W, H, vacuum) {
     var world = growth(WORLD), us = growth(US);
-    var FIRST = 1970, LAST = 2026, YMAX = 600;
+    var FIRST = 1970, LAST = 2026, YMAX = vacuum ? 2400 : 600;
     var narrow = W < 380;
     var m = { t: 8, r: narrow ? 54 : 96, b: 40, l: 44 };
     var pw = W - m.l - m.r, ph = H - m.t - m.b;
@@ -97,7 +98,7 @@
       "aria-label": "Line chart of GDP growth since 1970, adjusted for inflation. By 2026 world GDP is up about 509% and United States GDP about 357%." }, box);
 
     // faint grid, a few labels
-    [0, 200, 400, 600].forEach(function (v) {
+    (vacuum ? [0] : [0, 200, 400, 600]).forEach(function (v) {
       el("line", { x1: m.l, x2: m.l + pw, y1: y(v), y2: y(v), class: "c-grid" }, svg);
       el("text", { x: m.l - 6, y: y(v) + 3.5, "text-anchor": "end" }, svg, v ? "+" + v + "%" : "0");
     });
@@ -106,9 +107,13 @@
     });
     var endTick = el("text", { x: x(LAST), y: m.t + ph + 15, "text-anchor": "middle" }, svg, LAST);
 
+    if (vacuum) {
+      var size = Math.max(22, Math.min(46, pw / 7.5));
+      el("text", { x: m.l + pw / 2 + size * 0.2, y: m.t + ph * 0.42, "text-anchor": "middle", class: "c-vacuum", style: "font-size:" + size + "px" }, svg, "VACUUM");
+    }
     // the two milk aisles, in the empty corner the rising lines leave
     var th = Math.min(ph * 0.4, pw * 0.26), tx = m.l + 8;
-    [["milk-1970s-thumb.jpg", 319 / 360, "1970s"], ["milk-2026-thumb.jpg", 360 / 270, "2026"]].forEach(function (p, i) {
+    (vacuum ? [] : [["milk-1970s-thumb.jpg", 319 / 360, "1970s"], ["milk-2026-thumb.jpg", 360 / 270, "2026"]]).forEach(function (p, i) {
       var w = th * p[1], id = "c-clip-" + i + "-" + Math.round(W);
       var cp = el("clipPath", { id: id }, svg);
       el("rect", { x: tx, y: m.t + 6, width: w, height: th, rx: 4 }, cp);
@@ -124,12 +129,12 @@
       el("path", { d: smooth(pts.slice(0, -1)), class: "c-line " + s[1] }, svg);
       el("path", { d: "M" + pts[pts.length - 2].join(" ") + "L" + pts[pts.length - 1].join(" "), class: "c-line c-dash " + s[1] }, svg);
     });
-    var labels = [[world, "c-a", "World"], [us, "c-b", narrow ? "US" : "United States"]].map(function (s) {
+    var labels = [[world, "c-a", "World", -11], [us, "c-b", narrow ? "US" : "United States", 9]].map(function (s) {
       var end = s[0][s[0].length - 1];
-      var g = el("g", {}, svg);
+      var g = el("g", {}, svg), nudge = vacuum ? s[3] : 0;   // under the tall sky the two ends sit close: part their labels
       el("circle", { cx: x(end[0]), cy: y(end[1]), r: 3.5, class: "c-dot " + s[1] }, g);
-      el("text", { x: x(end[0]) + 8, y: y(end[1]) - 1, class: "c-name" }, g, s[2]);
-      el("text", { x: x(end[0]) + 8, y: y(end[1]) + 12, class: "c-val" }, g, pct(end[1]));
+      el("text", { x: x(end[0]) + 8, y: y(end[1]) - 1 + nudge, class: "c-name" }, g, s[2]);
+      el("text", { x: x(end[0]) + 8, y: y(end[1]) + 12 + nudge, class: "c-val" }, g, pct(end[1]));
       return g;
     });
 
@@ -193,7 +198,9 @@
     hit.addEventListener("pointerdown", read);
     hit.addEventListener("pointerleave", rest);
     hit.addEventListener("pointercancel", rest);
-  };
+  }
+  CHARTS["gdp-since-1970"] = function (box, W, H) { gdp(box, W, H, false); };
+  CHARTS["gdp-vacuum"] = function (box, W, H) { gdp(box, W, H, true); };
 
   /* ------------------------------------------------------------------------------------------------
    * Gen Z: richer than earlier generations at the same age, and more of them say life seems meaningless.

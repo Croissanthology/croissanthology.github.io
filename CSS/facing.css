@@ -233,6 +233,7 @@ figure.plate.chart .c-val { fill: var(--ink-soft); font-size: 11px; }
 figure.plate.chart .c-who { fill: var(--ink-soft); font-size: 11px; }
 figure.plate.chart .c-note { fill: var(--accent-ink); }
 figure.plate.chart .c-read { paint-order: stroke; stroke: var(--page); stroke-width: 3px; stroke-linejoin: round; fill: var(--ink); font-weight: 600; }
+figure.plate.chart .c-vacuum { font-family: var(--display); letter-spacing: .4em; fill: color-mix(in srgb, var(--muted) 75%, var(--page)); }
 figure.plate.chart .c-grid { stroke: var(--rule); stroke-width: 1; shape-rendering: crispEdges; }
 figure.plate.chart .c-hair { stroke: var(--muted); stroke-width: 1; shape-rendering: crispEdges; }
 figure.plate.chart .c-line { fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
