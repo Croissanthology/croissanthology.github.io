@@ -1,40 +1,21 @@
 {
  "date": "2026-11-29",
- "looked_up": 86,
+ "looked_up": 4,
  "this_run": {
-  "wiki": 20,
-  "post": 5,
-  "page": 14,
-  "page (framed)": 21,
-  "tweet": 8,
-  "image": 3
+  "page": 1,
+  "page (framed)": 2,
+  "tweet": 1
  },
- "skipped_this_run": {
-  "refused (429)": 1,
-  "refused (403)": 8,
-  "no title, and it can't be framed": 1,
-  "handled on the page": 4,
-  "couldn't connect (ReadTimeout)": 1
- },
+ "skipped_this_run": {},
  "all_links": {
-  "tweet": 60,
-  "wiki": 76,
-  "page": 61,
-  "page (framed)": 139,
+  "tweet": 61,
+  "wiki": 74,
+  "page": 62,
+  "page (framed)": 141,
   "post": 16,
-  "no preview": 56,
+  "no preview": 54,
   "repo": 4,
   "image": 7
  },
- "sites_that_refused": [
-  "escholarship.org",
-  "forum.effectivealtruism.org",
-  "ij.org",
-  "josephheath.substack.com",
-  "nicholasdecker.substack.com",
-  "www.builderonline.com",
-  "www.corning.com",
-  "www.nestle.com",
-  "www.shimano.com"
- ]
+ "sites_that_refused": []
 }
