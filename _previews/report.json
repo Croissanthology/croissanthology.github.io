@@ -1,34 +1,40 @@
 {
- "date": "2026-11-28",
- "looked_up": 21,
+ "date": "2026-11-29",
+ "looked_up": 86,
  "this_run": {
-  "page": 2,
-  "page (framed)": 1
+  "wiki": 20,
+  "post": 5,
+  "page": 14,
+  "page (framed)": 21,
+  "tweet": 8,
+  "image": 3
  },
  "skipped_this_run": {
-  "robots.txt says no": 3,
-  "handled on the page": 2,
-  "not a tweet": 5,
-  "refused (403)": 5,
-  "status 404": 1,
-  "not a post": 1,
-  "not a page (application/pdf)": 1
+  "refused (429)": 1,
+  "refused (403)": 8,
+  "no title, and it can't be framed": 1,
+  "handled on the page": 4,
+  "couldn't connect (ReadTimeout)": 1
  },
  "all_links": {
-  "tweet": 52,
-  "wiki": 56,
-  "page": 47,
-  "page (framed)": 118,
-  "post": 11,
-  "no preview": 41,
+  "tweet": 60,
+  "wiki": 76,
+  "page": 61,
+  "page (framed)": 139,
+  "post": 16,
+  "no preview": 56,
   "repo": 4,
-  "image": 4
+  "image": 7
  },
  "sites_that_refused": [
+  "escholarship.org",
+  "forum.effectivealtruism.org",
+  "ij.org",
   "josephheath.substack.com",
-  "thezvi.substack.com",
-  "vishalblog.substack.com",
-  "www.forbes.com",
-  "www.patreon.com"
+  "nicholasdecker.substack.com",
+  "www.builderonline.com",
+  "www.corning.com",
+  "www.nestle.com",
+  "www.shimano.com"
  ]
 }
