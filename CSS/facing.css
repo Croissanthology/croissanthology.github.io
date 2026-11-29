@@ -71,12 +71,14 @@
     color-scheme: light;
   }
 }
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) figure.plate.chart { --c-a: #6b4fa8; --c-b: #c06a12; } }
 :root[data-theme="light"] {
   --night: #e4dde9; --page: #f0ebf4; --ink: #24202b; --ink-soft: #4f4860; --muted: #786f87; --heading: #5d5d61;
   --accent: #f4a63c; --accent-ink: #a5650c; --berry: #cf3f58; --lav: #77698f; --rule: #dad4e4; --spine: rgba(60, 40, 90, .22); --flash: #ece4f5;
   --ph-bg: #f0edf5; --ph-line: #d9d2e4; --ph-ink: #786f87;
   color-scheme: light;
 }
+:root[data-theme="light"] figure.plate.chart { --c-a: #6b4fa8; --c-b: #c06a12; }
 
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; background: var(--page); }
@@ -206,6 +208,40 @@ figure.plate iframe.owid { display: block; width: 100%; height: 600px; max-heigh
 .toc .year { margin: 1rem 0 .35rem; font-size: .95rem; font-variant-caps: all-small-caps; letter-spacing: .12em; color: var(--muted); }
 .toc section > .year:first-child { margin-top: 0; }
 .flow figcaption { font-size: .78em; line-height: 1.4; color: var(--muted); font-style: italic; }
+.flow figcaption em { font-style: normal; }  /* captions are set in italics, so their emphasis is roman */
+figure.plate > a.shot { display: block; }  /* a picture that is itself a link (a screenshot of a tweet) */
+/* two pictures side by side at one height (a before and an after): each takes width in proportion to its shape */
+figure.plate .duo { display: flex; gap: .5em; align-items: flex-start; }
+figure.plate .duo > figure { margin: 0; min-width: 0; display: flex; flex-direction: column; gap: .4em; }
+
+/* charts (javascript/charts.js): one SVG drawn at the figure's width, in the page's colours.
+   --c-a and --c-b are the two series colours, chosen to stay apart for colour-blind readers on each page colour. */
+figure.plate.chart { --c-a: #8f72d4; --c-b: #c97d1c; }
+figure.plate.chart .chart-box { position: relative; width: 100%; }
+figure.plate.chart svg { position: absolute; inset: 0; display: block; overflow: visible; touch-action: pan-y; -webkit-user-select: none; user-select: none; }
+figure.plate.chart text { font: 400 10.5px/1 var(--sans); fill: var(--muted); font-variant-numeric: tabular-nums lining-nums; }
+figure.plate.chart .c-name { fill: var(--ink); font-weight: 600; font-size: 11.5px; }
+figure.plate.chart .c-val { fill: var(--ink-soft); font-size: 11px; }
+figure.plate.chart .c-who { fill: var(--ink-soft); font-size: 11px; }
+figure.plate.chart .c-note { fill: var(--accent-ink); }
+figure.plate.chart .c-read { paint-order: stroke; stroke: var(--page); stroke-width: 3px; stroke-linejoin: round; fill: var(--ink); font-weight: 600; }
+figure.plate.chart .c-grid { stroke: var(--rule); stroke-width: 1; shape-rendering: crispEdges; }
+figure.plate.chart .c-hair { stroke: var(--muted); stroke-width: 1; shape-rendering: crispEdges; }
+figure.plate.chart .c-line { fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+figure.plate.chart .c-dash { stroke-dasharray: 2 4; }
+figure.plate.chart .c-line.c-a { stroke: var(--c-a); }
+figure.plate.chart .c-line.c-b { stroke: var(--c-b); }
+figure.plate.chart .c-dot { stroke: var(--page); stroke-width: 2; }
+figure.plate.chart .c-dot.c-a { fill: var(--c-a); }
+figure.plate.chart .c-dot.c-b { fill: var(--c-b); }
+figure.plate.chart .c-carton { fill: var(--ink-soft); }
+figure.plate.chart .c-k1 { fill: var(--lav); } figure.plate.chart .c-k2 { fill: var(--c-b); } figure.plate.chart .c-k3 { fill: var(--berry); }
+figure.plate.chart .c-k4 { fill: var(--c-a); } figure.plate.chart .c-k5 { fill: var(--accent); } figure.plate.chart .c-k6 { fill: var(--muted); }
+figure.plate.chart .c-bar { cursor: default; outline: none; transition: opacity .15s ease; }
+figure.plate.chart .c-bar .c-fill { fill: color-mix(in srgb, var(--muted) 45%, var(--page)); }
+figure.plate.chart .c-bar.c-z .c-fill { fill: var(--c-b); }
+figure.plate.chart .c-bar.c-dim { opacity: .35; }
+figure.plate.chart .c-bar:focus-visible .c-fill { stroke: var(--accent-ink); stroke-width: 2; }
 
 .fn-ref a { color: var(--accent-ink); font: 650 .76em/1 var(--sans); vertical-align: .55em; font-variant-numeric: lining-nums;
   text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 2px; }
