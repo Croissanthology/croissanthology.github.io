@@ -214,6 +214,14 @@ figure.plate > a.shot { display: block; }  /* a picture that is itself a link (a
 figure.plate .duo { display: flex; gap: .5em; align-items: flex-start; }
 figure.plate .duo > figure { margin: 0; min-width: 0; display: flex; flex-direction: column; gap: .4em; }
 
+/* arrows at the foot of a page that is one part of a longer essay: back to the left, onward to the right */
+.flow .pager { display: flex; justify-content: space-between; align-items: baseline; gap: 1.5em; margin-top: 3em; padding-top: 1em; border-top: 1px solid var(--rule);
+  font-variant-caps: small-caps; font-weight: 600; font-size: .92em; line-height: 1.3; letter-spacing: .01em; hyphens: manual; }
+.flow .pager a { text-decoration: none; color: var(--heading); }
+.flow .pager a:hover { color: var(--accent-ink); }
+.flow .pager .next { margin-left: auto; text-align: right; }
+.flow .pager span[aria-hidden] { color: var(--accent-ink); font-variant-caps: normal; }
+
 /* charts (javascript/charts.js): one SVG drawn at the figure's width, in the page's colours.
    --c-a and --c-b are the two series colours, chosen to stay apart for colour-blind readers on each page colour. */
 figure.plate.chart { --c-a: #8f72d4; --c-b: #c97d1c; }

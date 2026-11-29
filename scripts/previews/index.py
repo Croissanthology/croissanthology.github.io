@@ -388,15 +388,16 @@ def main():
 
     master = json.loads(MASTER.read_text()) if MASTER.exists() else {}
     posts = {p.parent.name: links_in(p) for p in sorted((ROOT / "subslop").glob("*/index.html"))}
-    # pages written by hand and set like a post (layout: facing-post, e.g. /roadmap/) get previews too,
-    # in a file named after their address
-    for p in sorted(ROOT.glob("*.html")):
+    # pages written by hand and set like a post (layout: facing-post, e.g. /roadmap/ or the parts of
+    # /matsnum-opus/) get previews too, in a file named by their "previews:" line, or else after their address
+    for p in sorted(list(ROOT.glob("*.html")) + list(ROOT.glob("[!_]*/*.html"))):
         front = re.match(r"---\n(.*?)\n---", p.read_text(), re.S)
         if not front or not re.search(r'^layout:\s*"?facing-post"?\s*$', front.group(1), re.M):
             continue
-        address = re.search(r'^permalink:\s*"?/([\w-]+)/?"?\s*$', front.group(1), re.M)
-        if address and address.group(1) not in posts:
-            posts[address.group(1)] = links_in(p)
+        name = (re.search(r'^previews:\s*"?([\w-]+)"?\s*$', front.group(1), re.M)
+                or re.search(r'^permalink:\s*"?/([\w-]+)/?"?\s*$', front.group(1), re.M))
+        if name and name.group(1) not in posts:
+            posts[name.group(1)] = links_in(p)
     wanted = []
     for hrefs in posts.values():
         for h in hrefs:
