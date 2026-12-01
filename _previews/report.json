@@ -1,19 +1,23 @@
 {
- "date": "2026-11-29",
- "looked_up": 4,
+ "date": "2026-12-01",
+ "looked_up": 13,
  "this_run": {
-  "page": 1,
-  "page (framed)": 2,
-  "tweet": 1
+  "page (framed)": 2
  },
- "skipped_this_run": {},
+ "skipped_this_run": {
+  "couldn't connect (ConnectionError)": 2,
+  "not a page (application/pdf)": 3,
+  "handled on the page": 4,
+  "not a tweet": 1,
+  "couldn't connect (ReadTimeout)": 1
+ },
  "all_links": {
   "tweet": 61,
   "wiki": 74,
   "page": 62,
-  "page (framed)": 141,
+  "page (framed)": 143,
   "post": 16,
-  "no preview": 54,
+  "no preview": 52,
   "repo": 4,
   "image": 7
  },
