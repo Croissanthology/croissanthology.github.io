@@ -1,27 +1,32 @@
 {
- "date": "2026-12-05",
- "looked_up": 6,
- "this_run": {},
+ "date": "2026-12-06",
+ "looked_up": 22,
+ "this_run": {
+  "post": 4,
+  "page": 1
+ },
  "skipped_this_run": {
-  "refused (403)": 3,
-  "couldn't connect (ReadTimeout)": 1,
-  "handled on the page": 1,
-  "refused (429)": 1
+  "robots.txt says no": 3,
+  "handled on the page": 3,
+  "not a tweet": 5,
+  "status 404": 1,
+  "not a post": 1,
+  "not a page (application/pdf)": 1,
+  "refused (403)": 3
  },
  "all_links": {
   "tweet": 61,
   "wiki": 74,
-  "page": 63,
+  "page": 64,
   "page (framed)": 143,
-  "post": 16,
-  "no preview": 51,
+  "post": 20,
+  "no preview": 46,
   "repo": 4,
   "image": 7
  },
  "sites_that_refused": [
-  "forum.effectivealtruism.org",
-  "ij.org",
-  "www.builderonline.com",
-  "www.shimano.com"
+  "escholarship.org",
+  "www.corning.com",
+  "www.forbes.com"
  ]
 }
