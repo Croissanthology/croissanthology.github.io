@@ -1,18 +1,14 @@
 {
- "date": "2026-12-06",
- "looked_up": 22,
- "this_run": {
-  "post": 4,
-  "page": 1
- },
+ "date": "2026-12-08",
+ "looked_up": 14,
+ "this_run": {},
  "skipped_this_run": {
-  "robots.txt says no": 3,
-  "handled on the page": 3,
-  "not a tweet": 5,
-  "status 404": 1,
-  "not a post": 1,
-  "not a page (application/pdf)": 1,
-  "refused (403)": 3
+  "couldn't connect (ConnectionError)": 2,
+  "not a page (application/pdf)": 3,
+  "handled on the page": 6,
+  "not a tweet": 1,
+  "couldn't connect (ReadTimeout)": 1,
+  "refused (403)": 1
  },
  "all_links": {
   "tweet": 61,
@@ -25,8 +21,6 @@
   "image": 7
  },
  "sites_that_refused": [
-  "escholarship.org",
-  "www.corning.com",
-  "www.forbes.com"
+  "josephheath.substack.com"
  ]
 }
