@@ -1,14 +1,15 @@
 {
- "date": "2026-12-08",
- "looked_up": 14,
+ "date": "2026-12-10",
+ "looked_up": 9,
  "this_run": {},
  "skipped_this_run": {
-  "couldn't connect (ConnectionError)": 2,
-  "not a page (application/pdf)": 3,
-  "handled on the page": 6,
+  "status 405": 1,
+  "no title, and it can't be framed": 1,
+  "refused (403)": 3,
+  "not a post": 1,
   "not a tweet": 1,
-  "couldn't connect (ReadTimeout)": 1,
-  "refused (403)": 1
+  "handled on the page": 1,
+  "not a page (application/pdf)": 1
  },
  "all_links": {
   "tweet": 61,
@@ -21,6 +22,8 @@
   "image": 7
  },
  "sites_that_refused": [
-  "josephheath.substack.com"
+  "importai.substack.com",
+  "lesswrong.substack.com",
+  "www.metaculus.com"
  ]
 }
