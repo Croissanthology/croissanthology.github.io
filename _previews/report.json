@@ -1,14 +1,11 @@
 {
- "date": "2026-12-12",
- "looked_up": 16,
- "this_run": {
-  "post": 2,
-  "page": 2,
-  "tweet": 3,
-  "wiki": 7,
-  "page (framed)": 2
+ "date": "2026-12-13",
+ "looked_up": 3,
+ "this_run": {},
+ "skipped_this_run": {
+  "refused (403)": 2,
+  "handled on the page": 1
  },
- "skipped_this_run": {},
  "all_links": {
   "tweet": 64,
   "wiki": 81,
@@ -19,5 +16,8 @@
   "repo": 4,
   "image": 7
  },
- "sites_that_refused": []
+ "sites_that_refused": [
+  "escholarship.org",
+  "www.corning.com"
+ ]
 }
