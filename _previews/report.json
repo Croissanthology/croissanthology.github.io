@@ -1,10 +1,17 @@
 {
- "date": "2026-12-13",
- "looked_up": 3,
+ "date": "2026-12-14",
+ "looked_up": 25,
  "this_run": {},
  "skipped_this_run": {
-  "refused (403)": 2,
-  "handled on the page": 1
+  "robots.txt says no": 3,
+  "handled on the page": 6,
+  "not a tweet": 6,
+  "status 404": 1,
+  "couldn't connect (ConnectionError)": 2,
+  "not a page (application/pdf)": 4,
+  "not a post": 1,
+  "couldn't connect (ReadTimeout)": 1,
+  "refused (403)": 1
  },
  "all_links": {
   "tweet": 64,
@@ -17,7 +24,6 @@
   "image": 7
  },
  "sites_that_refused": [
-  "escholarship.org",
-  "www.corning.com"
+  "www.forbes.com"
  ]
 }
