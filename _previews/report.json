@@ -1,17 +1,14 @@
 {
- "date": "2026-12-17",
- "looked_up": 15,
+ "date": "2026-12-20",
+ "looked_up": 14,
  "this_run": {},
  "skipped_this_run": {
-  "status 405": 1,
-  "no title, and it can't be framed": 1,
-  "refused (403)": 6,
-  "not a post": 1,
+  "couldn't connect (ConnectionError)": 2,
+  "not a page (application/pdf)": 3,
+  "handled on the page": 5,
   "not a tweet": 1,
-  "handled on the page": 2,
-  "not a page (application/pdf)": 1,
   "couldn't connect (ReadTimeout)": 1,
-  "refused (429)": 1
+  "refused (403)": 2
  },
  "all_links": {
   "tweet": 64,
@@ -24,12 +21,7 @@
   "image": 7
  },
  "sites_that_refused": [
-  "forum.effectivealtruism.org",
-  "ij.org",
-  "importai.substack.com",
-  "lesswrong.substack.com",
-  "www.builderonline.com",
-  "www.metaculus.com",
-  "www.shimano.com"
+  "escholarship.org",
+  "www.corning.com"
  ]
 }
