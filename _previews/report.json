@@ -1,15 +1,12 @@
 {
- "date": "2026-12-22",
- "looked_up": 14,
+ "date": "2026-12-23",
+ "looked_up": 6,
  "this_run": {},
  "skipped_this_run": {
-  "robots.txt says no": 3,
-  "handled on the page": 2,
-  "not a tweet": 5,
-  "status 404": 1,
-  "not a post": 1,
-  "not a page (application/pdf)": 1,
-  "refused (403)": 1
+  "refused (403)": 3,
+  "couldn't connect (ReadTimeout)": 1,
+  "handled on the page": 1,
+  "refused (429)": 1
  },
  "all_links": {
   "tweet": 64,
@@ -22,6 +19,9 @@
   "image": 7
  },
  "sites_that_refused": [
-  "www.forbes.com"
+  "forum.effectivealtruism.org",
+  "ij.org",
+  "www.builderonline.com",
+  "www.shimano.com"
  ]
 }
