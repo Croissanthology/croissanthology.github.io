@@ -1,23 +1,28 @@
 {
- "date": "2026-12-26",
- "looked_up": 11,
- "this_run": {},
+ "date": "2026-12-27",
+ "looked_up": 27,
+ "this_run": {
+  "page": 6,
+  "tweet": 5,
+  "page (framed)": 8,
+  "wiki": 5,
+  "post": 1
+ },
  "skipped_this_run": {
-  "couldn't connect (ConnectionError)": 2,
-  "not a page (application/pdf)": 3,
-  "handled on the page": 4,
-  "not a tweet": 1,
-  "couldn't connect (ReadTimeout)": 1
+  "refused (403)": 1,
+  "handled on the page": 1
  },
  "all_links": {
   "tweet": 64,
   "wiki": 81,
-  "page": 66,
+  "page": 67,
   "page (framed)": 145,
   "post": 22,
-  "no preview": 46,
+  "no preview": 45,
   "repo": 4,
   "image": 7
  },
- "sites_that_refused": []
+ "sites_that_refused": [
+  "escholarship.org"
+ ]
 }
