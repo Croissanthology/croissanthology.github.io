@@ -1,28 +1,26 @@
 {
- "date": "2026-12-27",
- "looked_up": 27,
+ "date": "2026-12-28",
+ "looked_up": 28,
  "this_run": {
-  "page": 6,
   "tweet": 5,
-  "page (framed)": 8,
+  "page": 7,
   "wiki": 5,
-  "post": 1
+  "page (framed)": 8,
+  "repo": 1,
+  "image": 1
  },
  "skipped_this_run": {
-  "refused (403)": 1,
-  "handled on the page": 1
+  "status 404": 1
  },
  "all_links": {
-  "tweet": 64,
+  "tweet": 63,
   "wiki": 81,
   "page": 67,
   "page (framed)": 145,
   "post": 22,
-  "no preview": 45,
+  "no preview": 46,
   "repo": 4,
   "image": 7
  },
- "sites_that_refused": [
-  "escholarship.org"
- ]
+ "sites_that_refused": []
 }
