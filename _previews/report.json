@@ -1,26 +1,35 @@
 {
- "date": "2026-12-28",
- "looked_up": 28,
+ "date": "2026-12-29",
+ "looked_up": 39,
  "this_run": {
-  "tweet": 5,
-  "page": 7,
-  "wiki": 5,
-  "page (framed)": 8,
-  "repo": 1,
+  "wiki": 10,
+  "page (framed)": 9,
+  "post": 4,
+  "tweet": 4,
+  "page": 4,
   "image": 1
  },
  "skipped_this_run": {
-  "status 404": 1
+  "status 404": 1,
+  "refused (403)": 3,
+  "couldn't connect (ReadTimeout)": 1,
+  "handled on the page": 1,
+  "refused (429)": 1
  },
  "all_links": {
-  "tweet": 63,
+  "tweet": 62,
   "wiki": 81,
-  "page": 67,
-  "page (framed)": 145,
+  "page": 68,
+  "page (framed)": 144,
   "post": 22,
-  "no preview": 46,
+  "no preview": 47,
   "repo": 4,
   "image": 7
  },
- "sites_that_refused": []
+ "sites_that_refused": [
+  "forum.effectivealtruism.org",
+  "ij.org",
+  "www.builderonline.com",
+  "www.shimano.com"
+ ]
 }
