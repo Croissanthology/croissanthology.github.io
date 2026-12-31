@@ -1,34 +1,34 @@
 {
- "date": "2026-12-30",
- "looked_up": 42,
+ "date": "2026-12-31",
+ "looked_up": 41,
  "this_run": {
-  "tweet": 8,
-  "post": 1,
-  "page (framed)": 8,
-  "wiki": 5,
-  "page": 5,
-  "image": 1
+  "page (framed)": 16,
+  "tweet": 3,
+  "repo": 1,
+  "wiki": 6,
+  "post": 3,
+  "page": 5
  },
  "skipped_this_run": {
-  "robots.txt says no": 3,
-  "handled on the page": 2,
-  "not a tweet": 5,
-  "status 404": 1,
+  "refused (403)": 2,
+  "no title, and it can't be framed": 1,
   "not a post": 1,
-  "not a page (application/pdf)": 1,
-  "refused (403)": 1
+  "not a tweet": 1,
+  "handled on the page": 1,
+  "not a page (application/pdf)": 1
  },
  "all_links": {
   "tweet": 62,
   "wiki": 81,
   "page": 68,
   "page (framed)": 144,
-  "post": 22,
-  "no preview": 47,
+  "post": 24,
+  "no preview": 45,
   "repo": 4,
   "image": 7
  },
  "sites_that_refused": [
-  "www.forbes.com"
+  "www.loebclassics.com",
+  "www.metaculus.com"
  ]
 }
