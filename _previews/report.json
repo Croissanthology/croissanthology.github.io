@@ -1,21 +1,20 @@
 {
- "date": "2026-12-31",
- "looked_up": 41,
+ "date": "2027-01-01",
+ "looked_up": 40,
  "this_run": {
-  "page (framed)": 16,
-  "tweet": 3,
-  "repo": 1,
-  "wiki": 6,
-  "post": 3,
-  "page": 5
+  "wiki": 5,
+  "page (framed)": 14,
+  "tweet": 4,
+  "post": 1,
+  "page": 2
  },
  "skipped_this_run": {
-  "refused (403)": 2,
-  "no title, and it can't be framed": 1,
-  "not a post": 1,
+  "couldn't connect (ConnectionError)": 2,
+  "not a page (application/pdf)": 3,
+  "handled on the page": 6,
   "not a tweet": 1,
-  "handled on the page": 1,
-  "not a page (application/pdf)": 1
+  "couldn't connect (ReadTimeout)": 1,
+  "refused (403)": 1
  },
  "all_links": {
   "tweet": 62,
@@ -28,7 +27,6 @@
   "image": 7
  },
  "sites_that_refused": [
-  "www.loebclassics.com",
-  "www.metaculus.com"
+  "josephheath.substack.com"
  ]
 }
